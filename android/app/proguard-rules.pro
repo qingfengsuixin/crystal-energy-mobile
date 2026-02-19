@@ -8,3 +8,23 @@
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
 # Add any project specific keep options here:
+
+# React Native
+-keep class com.facebook.react.** { *; }
+-keep class com.facebook.hermes.** { *; }
+
+# SQLite
+-keep class org.pgsqlite.** { *; }
+-keep class net.sqlcipher.** { *; }
+
+# React Native SVG
+-keep public class com.horcrux.svg.** { *; }
+
+# React Native View Shot
+-keep class fr.greweb.reactnativeviewshot.** { *; }
+
+# React Native FS
+-keep class com.rnfs.** { *; }
+
+# React Native Share
+-keep class cl.json.** { *; }

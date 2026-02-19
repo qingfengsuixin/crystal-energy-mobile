@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-01-30T09:56:38.078Z",
+  "success": true,
+  "sourceImage": {
+    "path": "./fengmian.png",
+    "size": {
+      "width": 2048,
+      "height": 2048
+    },
+    "format": "png"
+  },
+  "generatedIcons": {
+    "ios": 9,
+    "android": 10
+  },
+  "replacedFiles": {
+    "ios": [
+      "icon-20@2x.png",
+      "icon-20@3x.png",
+      "icon-29@2x.png",
+      "icon-29@3x.png",
+      "icon-40@2x.png",
+      "icon-40@3x.png",
+      "icon-60@2x.png",
+      "icon-60@3x.png",
+      "icon-1024@1x.png"
+    ],
+    "android": [
+      "mipmap-mdpi/ic_launcher.png",
+      "mipmap-mdpi/ic_launcher_round.png",
+      "mipmap-hdpi/ic_launcher.png",
+      "mipmap-hdpi/ic_launcher_round.png",
+      "mipmap-xhdpi/ic_launcher.png",
+      "mipmap-xhdpi/ic_launcher_round.png",
+      "mipmap-xxhdpi/ic_launcher.png",
+      "mipmap-xxhdpi/ic_launcher_round.png",
+      "mipmap-xxxhdpi/ic_launcher.png",
+      "mipmap-xxxhdpi/ic_launcher_round.png"
+    ]
+  },
+  "verification": {
+    "ios": {
+      "success": true,
+      "checkedFiles": 9,
+      "missingFiles": [],
+      "incorrectSizes": [],
+      "errors": []
+    },
+    "android": {
+      "success": true,
+      "checkedFiles": 10,
+      "missingFiles": [],
+      "incorrectSizes": [],
+      "errors": []
+    }
+  },
+  "errors": [],
+  "warnings": []
+}
